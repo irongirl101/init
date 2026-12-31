@@ -173,6 +173,16 @@ def safe_parse_date(date_value):
     return None
 
 
+def is_pinned(page_data):
+    return str(page_data.get("pinned")).lower() in ("true", "1", "yes")
+
+
+def validate_pinned_posts(collections):
+    pinned_count = sum(1 for post in collections.get("post", []) if is_pinned(post))
+    if pinned_count > 3:
+        raise ValueError("At most 3 posts can be pinned; remove `pinned: true` from another post.")
+
+
 def _ensure_sequence(value):
     if value is None:
         return []
@@ -953,10 +963,15 @@ def main():
                         if l:
                             collections[l].append(pd)
 
+        validate_pinned_posts(collections)
+
         for layout_name, items in collections.items():
             if any(x.get("date") for x in items):
                 items.sort(
-                    key=lambda x: safe_parse_date(x.get("date")) or datetime.min,
+                    key=lambda x: (
+                        layout_name == "post" and is_pinned(x),
+                        safe_parse_date(x.get("date")) or datetime.min,
+                    ),
                     reverse=True,
                 )
             elif any(x.get("order") is not None for x in items):
@@ -1022,6 +1037,8 @@ def main():
                         for tag in page_data.get("tags") or []:
                              tags.setdefault(tag, []).append(page_data)
 
+        validate_pinned_posts(collections)
+
         removed = previous_slugs - current_slugs
         for slug in removed:
              if slug == "index":
@@ -1045,6 +1062,7 @@ def main():
             if has_date:
                      items.sort(
                         key=lambda x: (
+                            layout_name == "post" and is_pinned(x),
                             safe_parse_date(x.get("date")) or datetime.min
                         ),
                         reverse=True,

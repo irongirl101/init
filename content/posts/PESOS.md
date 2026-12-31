@@ -2,6 +2,7 @@
 title: "PES OpenSource, how it grew and how I did."
 date: "2026-10-09"
 layout: "post"
+pinned: true
 tags:
     - "FOSS"
     - "PESOS"
