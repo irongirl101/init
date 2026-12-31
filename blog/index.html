@@ -5,8 +5,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Blog | init</title>
-  <link rel="stylesheet" href="/init/assets/main-sl9AA-BY.css">
+  <title>writing corner | init</title>
+  <link rel="stylesheet" href="/init/assets/main-D-RMEcvB.css">
 </head>
 
 <body class="pt-24 min-h-screen flex flex-col ">
@@ -35,7 +35,7 @@
   <main class="flex-grow container mx-auto p-8">
     
 
-    <h1 class="text-5xl font-bold mb-6 mt-14">My Blog</h1>
+    <h1 class="text-5xl font-bold mb-6 mt-14">writing corner</h1>
 
     
     <article class="prose dark:prose-invert max-w-none">
@@ -44,7 +44,25 @@
     <div class="divider"></div>
     
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-8 grid-flow-dense">
+    <div class="flex flex-col gap-4 mb-6" id="blog-filter">
+        <div id="blog-series-tabs" class="tabs tabs-boxed w-fit" aria-label="Filter posts by series">
+            <button type="button" class="tab tab-active" data-series="all" aria-pressed="true">All</button>
+            <button type="button" class="tab" data-series="osf" aria-pressed="false">OSF</button>
+            <button type="button" class="tab" data-series="brew" aria-pressed="false">Brew</button>
+            <button type="button" class="tab" data-series="study notes" aria-pressed="false">footnotes</button>
+        </div>
+        <label class="input input-bordered flex items-center gap-2 w-full">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5 opacity-60">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-4-4"></path>
+            </svg>
+            <input id="blog-search" type="search" class="grow" placeholder="Search blog posts" autocomplete="off">
+        </label>
+        <div id="blog-tags" class="flex flex-wrap gap-2" aria-label="Filter posts by tag"></div>
+        <p id="blog-filter-count" class="text-sm opacity-70" aria-live="polite"></p>
+    </div>
+
+    <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-8 grid-flow-dense">
     
         
         
@@ -52,12 +70,208 @@
             
             
         
-        <a href="/init/posts/PESOS/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]">
+        <a href="/init/posts/firecracker/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="open source friday #31 - firecracker"
+           data-tags="virtualization,osf">
+            <div class="card-body flex flex-col justify-between h-full p-8">
+                <h2 class="card-title text-2xl md:text-3xl">
+                    Open Source Friday #31 - firecracker
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">virtualization</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-11-13</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/presidio/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="open source friday #31 - presidio"
+           data-tags="security,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #31 - presidio
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">security</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-11-06</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/istio/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="open source friday #30 - istio"
+           data-tags="istio,cncf,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #30 - istio
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">istio</span>
+                        
+                        <span class="badge badge-sm badge-outline">cncf</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-30</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/vert/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]"
+           data-title="open source friday #29 - vert"
+           data-tags="vert,files,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg">
+                    Open Source Friday #29 - VERT
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">vert</span>
+                        
+                        <span class="badge badge-sm badge-outline">files</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-23</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/wordcraft/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]"
+           data-title="open source friday #28 - wordcraft"
+           data-tags="rust,reimplmentation,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #28 - Wordcraft
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">rust</span>
+                        
+                        <span class="badge badge-sm badge-outline">reimplmentation</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-16</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/manim/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]"
+           data-title="open source friday #27 - manim"
+           data-tags="math,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #27 - manim
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">math</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-09</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/PESOS/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]"
+           data-title="pes opensource, how it grew and how i did."
+           data-tags="foss,pesos,blog">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
                     PES OpenSource, how it grew and how I did.
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-10-09</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">FOSS</span>
+                        
+                        <span class="badge badge-sm badge-outline">PESOS</span>
+                        
+                        <span class="badge badge-sm badge-outline">blog</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-09</p>
+                </div>
             </div>
         </a>
     
@@ -67,87 +281,30 @@
             
             
         
-        <a href="/init/posts/airflow/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #26 - Apache Airflow
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-10-02</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/indiafoss26/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    IndiaFOSS '26
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-28</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/xeneva/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg">
-                    Open Source Friday #25 - XenevaOS
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-25</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/wasm-bindgen/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #24 - wasm-bindgen
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-18</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/prometheus/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #23 - Prometheus
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-11</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/quaternions/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]">
+        <a href="/init/posts/airflow/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="open source friday #26 - apache airflow"
+           data-tags="apache,airflow,big data,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
-                    Quaternions
+                    Open Source Friday #26 - Apache Airflow
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-09</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Apache</span>
+                        
+                        <span class="badge badge-sm badge-outline">Airflow</span>
+                        
+                        <span class="badge badge-sm badge-outline">Big Data</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-10-02</p>
+                </div>
             </div>
         </a>
     
@@ -157,12 +314,191 @@
             
             
         
-        <a href="/init/posts/zeek/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]">
+        <a href="/init/posts/indiafoss26/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="indiafoss '26"
+           data-tags="conference,open source">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    IndiaFOSS '26
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">conference</span>
+                        
+                        <span class="badge badge-sm badge-outline">open source</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-28</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/xeneva/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="open source friday #25 - xenevaos"
+           data-tags="operating systems,xr,indiafoss,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #25 - XenevaOS
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Operating Systems</span>
+                        
+                        <span class="badge badge-sm badge-outline">XR</span>
+                        
+                        <span class="badge badge-sm badge-outline">IndiaFOSS</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-25</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/wasm-bindgen/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]"
+           data-title="open source friday #24 - wasm-bindgen"
+           data-tags="rust,wasm,tutorial,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg">
+                    Open Source Friday #24 - wasm-bindgen
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Rust</span>
+                        
+                        <span class="badge badge-sm badge-outline">WASM</span>
+                        
+                        <span class="badge badge-sm badge-outline">Tutorial</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-18</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/prometheus/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]"
+           data-title="open source friday #23 - prometheus"
+           data-tags="prometheus,cncf,monitoring,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #23 - Prometheus
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Prometheus</span>
+                        
+                        <span class="badge badge-sm badge-outline">CNCF</span>
+                        
+                        <span class="badge badge-sm badge-outline">Monitoring</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-11</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/quaternions/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]"
+           data-title="quaternions"
+           data-tags="arvr,quaternion,learning">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Quaternions
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">ARVR</span>
+                        
+                        <span class="badge badge-sm badge-outline">Quaternion</span>
+                        
+                        <span class="badge badge-sm badge-outline">Learning</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-09</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/zeek/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]"
+           data-title="open source friday #22 - zeek"
+           data-tags="zeek,security,monitoring,docs,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
                     Open Source Friday #22 - Zeek
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-04</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Zeek</span>
+                        
+                        <span class="badge badge-sm badge-outline">Security</span>
+                        
+                        <span class="badge badge-sm badge-outline">Monitoring</span>
+                        
+                        <span class="badge badge-sm badge-outline">Docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-04</p>
+                </div>
             </div>
         </a>
     
@@ -172,87 +508,30 @@
             
             
         
-        <a href="/init/posts/kafka/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Kafka
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-09-02</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/linux/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #21 - Linux
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-08-28</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/opentofu/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg">
-                    Open Source Friday #20 - OpenTofu
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-08-21</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/swiss/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #19 - The Swiss Government
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-08-14</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/ossfuzz/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #18 - OSS-Fuzz
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-08-07</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/crowdstrike/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]">
+        <a href="/init/posts/kafka/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="kafka"
+           data-tags="open source,kafka,learning,case study">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
-                    Crowdstrike Case Study
+                    Kafka
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-08-05</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Open Source</span>
+                        
+                        <span class="badge badge-sm badge-outline">Kafka</span>
+                        
+                        <span class="badge badge-sm badge-outline">Learning</span>
+                        
+                        <span class="badge badge-sm badge-outline">Case Study</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-09-02</p>
+                </div>
             </div>
         </a>
     
@@ -262,12 +541,195 @@
             
             
         
-        <a href="/init/posts/simian/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]">
+        <a href="/init/posts/linux/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="open source friday #21 - linux"
+           data-tags="linux,docs,linux foundation,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #21 - Linux
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Linux</span>
+                        
+                        <span class="badge badge-sm badge-outline">docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">Linux Foundation</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-08-28</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/opentofu/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="open source friday #20 - opentofu"
+           data-tags="cncf,cloud,docs,linux foundation,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #20 - OpenTofu
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">CNCF</span>
+                        
+                        <span class="badge badge-sm badge-outline">Cloud</span>
+                        
+                        <span class="badge badge-sm badge-outline">docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">Linux Foundation</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-08-21</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/swiss/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]"
+           data-title="open source friday #19 - the swiss government"
+           data-tags="swiss,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg">
+                    Open Source Friday #19 - The Swiss Government
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Swiss</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-08-14</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/ossfuzz/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]"
+           data-title="open source friday #18 - oss-fuzz"
+           data-tags="fuzzing,cybersecurity,google,docs,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #18 - OSS-Fuzz
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Fuzzing</span>
+                        
+                        <span class="badge badge-sm badge-outline">Cybersecurity</span>
+                        
+                        <span class="badge badge-sm badge-outline">google</span>
+                        
+                        <span class="badge badge-sm badge-outline">docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-08-07</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/crowdstrike/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]"
+           data-title="crowdstrike case study"
+           data-tags="cybersecurity,edr,learning,case study,crowdstrike">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Crowdstrike Case Study
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Cybersecurity</span>
+                        
+                        <span class="badge badge-sm badge-outline">EDR</span>
+                        
+                        <span class="badge badge-sm badge-outline">Learning</span>
+                        
+                        <span class="badge badge-sm badge-outline">Case Study</span>
+                        
+                        <span class="badge badge-sm badge-outline">Crowdstrike</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-08-05</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/simian/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]"
+           data-title="open source friday #17- netflix simian army"
+           data-tags="choas engineering,netflix,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
                     Open Source Friday #17- Netflix Simian Army
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-07-31</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">choas engineering</span>
+                        
+                        <span class="badge badge-sm badge-outline">netflix</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-07-31</p>
+                </div>
             </div>
         </a>
     
@@ -277,87 +739,36 @@
             
             
         
-        <a href="/init/posts/apollo/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #16 - Apollo 11
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-07-24</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/Lore/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #15 - Lore VCS
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-07-17</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/qemu/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg">
-                    Open Source Friday #14 - QEMU
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-07-10</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/pennylane/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #13 - PennyLane
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-07-03</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/langchain/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #12 - Langchain
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-06-26</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/ffmpeg/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]">
+        <a href="/init/posts/apollo/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="open source friday #16 - apollo 11"
+           data-tags="apollo11,assembly,history,agc,emulation,rad,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
-                    Open Source Friday #11 - FFmpeg
+                    Open Source Friday #16 - Apollo 11
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-06-19</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Apollo11</span>
+                        
+                        <span class="badge badge-sm badge-outline">Assembly</span>
+                        
+                        <span class="badge badge-sm badge-outline">history</span>
+                        
+                        <span class="badge badge-sm badge-outline">AGC</span>
+                        
+                        <span class="badge badge-sm badge-outline">Emulation</span>
+                        
+                        <span class="badge badge-sm badge-outline">RAD</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-07-24</p>
+                </div>
             </div>
         </a>
     
@@ -367,12 +778,195 @@
             
             
         
-        <a href="/init/posts/k8s/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]">
+        <a href="/init/posts/Lore/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="open source friday #15 - lore vcs"
+           data-tags="vcs,git,games,vfx,osf,docs">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #15 - Lore VCS
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">VCS</span>
+                        
+                        <span class="badge badge-sm badge-outline">git</span>
+                        
+                        <span class="badge badge-sm badge-outline">games</span>
+                        
+                        <span class="badge badge-sm badge-outline">vfx</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                        <span class="badge badge-sm badge-outline">docs</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-07-17</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/qemu/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="open source friday #14 - qemu"
+           data-tags="emulation,virtualization,systems,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #14 - QEMU
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Emulation</span>
+                        
+                        <span class="badge badge-sm badge-outline">Virtualization</span>
+                        
+                        <span class="badge badge-sm badge-outline">Systems</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-07-10</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/pennylane/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]"
+           data-title="open source friday #13 - pennylane"
+           data-tags="quantum,qml,osf,docs">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg">
+                    Open Source Friday #13 - PennyLane
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Quantum</span>
+                        
+                        <span class="badge badge-sm badge-outline">QML</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                        <span class="badge badge-sm badge-outline">Docs</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-07-03</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/langchain/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]"
+           data-title="open source friday #12 - langchain"
+           data-tags="ai,llms,rag,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #12 - Langchain
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">AI</span>
+                        
+                        <span class="badge badge-sm badge-outline">LLMs</span>
+                        
+                        <span class="badge badge-sm badge-outline">RAG</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-06-26</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/ffmpeg/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]"
+           data-title="open source friday #11 - ffmpeg"
+           data-tags="multimedia,commands,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #11 - FFmpeg
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">multimedia</span>
+                        
+                        <span class="badge badge-sm badge-outline">commands</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-06-19</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/k8s/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]"
+           data-title="open source friday #10 - kubernetes"
+           data-tags="cloud,containers,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
                     Open Source Friday #10 - Kubernetes
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-06-12</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Cloud</span>
+                        
+                        <span class="badge badge-sm badge-outline">Containers</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-06-12</p>
+                </div>
             </div>
         </a>
     
@@ -382,87 +976,30 @@
             
             
         
-        <a href="/init/posts/transmission/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #9 - Transmission
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-06-05</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/scrcpy/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #8 - Scrcpy
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-05-29</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/Ghidra/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg">
-                    Open Source Friday #7 - Ghidra
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-05-22</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/Xalg/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
-                    Open Source Friday #6 - The X Algorithm
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-05-15</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/maintainers/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
-                    Open Source Friday #5 - Maintainers
-                </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-05-08</p>
-            </div>
-        </a>
-    
-        
-        
-            
-            
-            
-        
-        <a href="/init/posts/rover/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]">
+        <a href="/init/posts/transmission/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="open source friday #9 - transmission"
+           data-tags="bittor,p2p,networking,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
-                    Open Source Friday #4 - Open Source Rover
+                    Open Source Friday #9 - Transmission
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-05-01</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">BitTor</span>
+                        
+                        <span class="badge badge-sm badge-outline">P2P</span>
+                        
+                        <span class="badge badge-sm badge-outline">networking</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-06-05</p>
+                </div>
             </div>
         </a>
     
@@ -472,12 +1009,193 @@
             
             
         
-        <a href="/init/posts/threejs/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]">
+        <a href="/init/posts/scrcpy/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="open source friday #8 - scrcpy"
+           data-tags="android,tcp/ip,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #8 - Scrcpy
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Android</span>
+                        
+                        <span class="badge badge-sm badge-outline">TCP/IP</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-05-29</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/Ghidra/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="open source friday #7 - ghidra"
+           data-tags="cybersec,c++,sre,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #7 - Ghidra
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Cybersec</span>
+                        
+                        <span class="badge badge-sm badge-outline">c++</span>
+                        
+                        <span class="badge badge-sm badge-outline">SRE</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-05-22</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/Xalg/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]"
+           data-title="open source friday #6 - the x algorithm"
+           data-tags="algorithms,ml,pipelines,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg">
+                    Open Source Friday #6 - The X Algorithm
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Algorithms</span>
+                        
+                        <span class="badge badge-sm badge-outline">ML</span>
+                        
+                        <span class="badge badge-sm badge-outline">pipelines</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-05-15</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/maintainers/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[180px]"
+           data-title="open source friday #5 - maintainers"
+           data-tags="maintainers,maythefourth,osfundamentals,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
+                    Open Source Friday #5 - Maintainers
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">Maintainers</span>
+                        
+                        <span class="badge badge-sm badge-outline">maythefourth</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSFundamentals</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-05-08</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/rover/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[150px]"
+           data-title="open source friday #4 - open source rover"
+           data-tags="robotics,software + robotics,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
+                    Open Source Friday #4 - Open Source Rover
+                </h2>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">robotics</span>
+                        
+                        <span class="badge badge-sm badge-outline">software + robotics</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-05-01</p>
+                </div>
+            </div>
+        </a>
+    
+        
+        
+            
+            
+            
+        
+        <a href="/init/posts/threejs/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[210px]"
+           data-title="open source friday #3 - three.js"
+           data-tags="javascript,library,three.js,docs,osf">
             <div class="card-body flex flex-col justify-between h-full p-8">
                 <h2 class="card-title text-2xl md:text-3xl">
                     Open Source Friday #3 - three.js
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-04-24</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">javascript</span>
+                        
+                        <span class="badge badge-sm badge-outline">library</span>
+                        
+                        <span class="badge badge-sm badge-outline">three.js</span>
+                        
+                        <span class="badge badge-sm badge-outline">docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-04-24</p>
+                </div>
             </div>
         </a>
     
@@ -487,12 +1205,34 @@
             
             
         
-        <a href="/init/posts/localsend/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg md:text-xl">
+        <a href="/init/posts/localsend/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 md:col-span-2 min-h-[220px]"
+           data-title="open source friday #2 - localsend"
+           data-tags="localsend,goat,protocol,docs,networking,osf">
+            <div class="card-body flex flex-col justify-between h-full p-8">
+                <h2 class="card-title text-2xl md:text-3xl">
                     Open Source Friday #2 - LocalSend
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-04-17</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">localsend</span>
+                        
+                        <span class="badge badge-sm badge-outline">goat</span>
+                        
+                        <span class="badge badge-sm badge-outline">protocol</span>
+                        
+                        <span class="badge badge-sm badge-outline">Docs</span>
+                        
+                        <span class="badge badge-sm badge-outline">networking</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-04-17</p>
+                </div>
             </div>
         </a>
     
@@ -502,12 +1242,32 @@
             
             
         
-        <a href="/init/posts/a2a/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]">
-            <div class="card-body flex flex-col justify-between h-full p-6">
-                <h2 class="card-title text-xl">
+        <a href="/init/posts/a2a/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[160px]"
+           data-title="open source friday #1 - a2a protocol"
+           data-tags="google,protocol,a2a,networking,osf">
+            <div class="card-body flex flex-col justify-between h-full p-5">
+                <h2 class="card-title text-lg md:text-xl">
                     Open Source Friday #1 - A2A Protocol
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: 2026-04-10</p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">google</span>
+                        
+                        <span class="badge badge-sm badge-outline">protocol</span>
+                        
+                        <span class="badge badge-sm badge-outline">a2a</span>
+                        
+                        <span class="badge badge-sm badge-outline">networking</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: 2026-04-10</p>
+                </div>
             </div>
         </a>
     
@@ -517,16 +1277,155 @@
             
             
         
-        <a href="/init/posts/first-blog/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[140px]">
-            <div class="card-body flex flex-col justify-between h-full p-5">
-                <h2 class="card-title text-lg">
+        <a href="/init/posts/first-blog/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 col-span-1 min-h-[200px]"
+           data-title="what are open source fridays"
+           data-tags="introduction,osf">
+            <div class="card-body flex flex-col justify-between h-full p-6">
+                <h2 class="card-title text-xl">
                     What are Open Source Fridays
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: </p>
+                <div class="mt-4 grow-0">
+                    
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        
+                        <span class="badge badge-sm badge-outline">introduction</span>
+                        
+                        <span class="badge badge-sm badge-outline">OSF</span>
+                        
+                    </div>
+                    
+                    <p class="text-sm opacity-70">Published: </p>
+                </div>
             </div>
         </a>
     
     </div>
+    <p id="blog-empty" class="hidden text-center opacity-70 py-12">
+        No posts match this filter.
+    </p>
+
+    <script>
+        (() => {
+            const cards = Array.from(document.querySelectorAll(".blog-card"));
+            const searchInput = document.getElementById("blog-search");
+            const tagsContainer = document.getElementById("blog-tags");
+            const seriesTabs = document.getElementById("blog-series-tabs");
+            const count = document.getElementById("blog-filter-count");
+            const empty = document.getElementById("blog-empty");
+            let activeTag = "";
+            let activeSeries = "all";
+
+            const tagsByKey = new Map();
+            const tagCounts = new Map();
+            cards.forEach(card => {
+                card.dataset.tags.split(",").forEach(tag => {
+                    const cleaned = tag.trim();
+                    if (cleaned) {
+                        const key = cleaned.toLowerCase();
+                        if (!tagsByKey.has(key)) tagsByKey.set(key, cleaned);
+                        tagCounts.set(key, (tagCounts.get(key) || 0) + 1);
+                    }
+                });
+            });
+
+            const makeTagButton = (key, label) => {
+                const button = document.createElement("button");
+                button.type = "button";
+                button.className = "btn btn-sm btn-outline";
+                button.textContent = label;
+                button.dataset.tag = key;
+                button.setAttribute("aria-pressed", key === activeTag ? "true" : "false");
+                if (key === activeTag) button.classList.add("btn-primary");
+
+                button.addEventListener("click", () => {
+                    activeTag = key;
+                    tagsContainer.querySelectorAll("button").forEach(item => {
+                        const active = item.dataset.tag === activeTag;
+                        item.classList.toggle("btn-primary", active);
+                        item.setAttribute("aria-pressed", active ? "true" : "false");
+                    });
+                    applyFilters();
+                });
+                return button;
+            };
+
+            tagsContainer.appendChild(makeTagButton("", "All"));
+
+            const sortedTags = Array.from(tagsByKey.entries()).sort((a, b) => {
+                const countDifference = (tagCounts.get(b[0]) || 0) - (tagCounts.get(a[0]) || 0);
+                return countDifference || a[1].localeCompare(b[1]);
+            });
+            const topTagCount = 6;
+            const topTags = sortedTags.slice(0, topTagCount);
+            const remainingTags = sortedTags.slice(topTagCount);
+
+            topTags.forEach(([key, label]) => {
+                tagsContainer.appendChild(makeTagButton(key, label));
+            });
+
+            if (remainingTags.length) {
+                const details = document.createElement("details");
+                details.className = "relative";
+
+                const summary = document.createElement("summary");
+                summary.className = "btn btn-sm btn-outline list-none";
+                summary.textContent = "More tags";
+                details.appendChild(summary);
+
+                const menu = document.createElement("ul");
+                menu.className = "menu absolute left-0 top-full z-50 mt-2 grid w-[min(90vw,48rem)] max-h-64 grid-cols-1 gap-1 overflow-y-auto rounded-box border border-base-content/10 bg-base-200/80 p-2 shadow-xl backdrop-blur-md sm:grid-cols-2 lg:grid-cols-3";
+
+                remainingTags.forEach(([key, label]) => {
+                    const item = document.createElement("li");
+                    const button = makeTagButton(key, `${label} (${tagCounts.get(key) || 0})`);
+                    button.className = "w-full justify-start";
+                    button.addEventListener("click", () => {
+                        details.open = false;
+                    });
+                    item.appendChild(button);
+                    menu.appendChild(item);
+                });
+
+                details.appendChild(menu);
+                tagsContainer.appendChild(details);
+            }
+
+            seriesTabs.querySelectorAll("[data-series]").forEach(tab => {
+                tab.addEventListener("click", () => {
+                    activeSeries = tab.dataset.series;
+                    seriesTabs.querySelectorAll("[data-series]").forEach(item => {
+                        const active = item === tab;
+                        item.classList.toggle("tab-active", active);
+                        item.setAttribute("aria-pressed", active ? "true" : "false");
+                    });
+                    applyFilters();
+                });
+            });
+
+            const applyFilters = () => {
+                const query = searchInput.value.trim().toLowerCase();
+                let visible = 0;
+
+                cards.forEach(card => {
+                    const title = card.dataset.title;
+                    const tags = card.dataset.tags.split(",").map(tag => tag.trim());
+                    const matchesSearch = !query || title.includes(query) || tags.some(tag => tag.includes(query));
+                    const matchesTag = !activeTag || tags.includes(activeTag);
+                    const matchesSeries = activeSeries === "all" || tags.includes(activeSeries);
+                    const show = matchesSearch && matchesTag && matchesSeries;
+                    card.classList.toggle("hidden", !show);
+                    if (show) visible += 1;
+                });
+
+                count.textContent = `${visible} post${visible === 1 ? "" : "s"} shown`;
+                empty.classList.toggle("hidden", visible !== 0);
+            };
+
+            searchInput.addEventListener("input", applyFilters);
+            applyFilters();
+        })();
+    </script>
 
   </main>
 
@@ -556,7 +1455,7 @@
   <footer class="mt-auto w-full text-center py-6">
     Generated using <a href = "https://github.com/Andy34G7/mettu">mettu<a>, with ❤️
   </footer>
-  <script type="module" src="/init/assets/main-D_s51sBZ.js"></script>
+  <script type="module" src="/init/assets/main-BXsnnhT9.js"></script>
 </body>
 
 </html>

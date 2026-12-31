@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="frank">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source Friday #29 - VERT | init</title>
+  <link rel="stylesheet" href="/init/assets/main-D-RMEcvB.css">
+</head>
+
+<body class="pt-24 min-h-screen flex flex-col ">
+  <canvas id="res-canvas"></canvas>
+  <div class="glass-navbar fixed top-4 left-0 right-0 mx-auto z-50">
+    <div class="navbar">
+    <div class="flex-1">
+      <a href="/init/" class="btn btn-ghost text-xl">init</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1">
+        
+        <li><a href="/init/">Home</a></li>
+        
+        <li><a href="/init/blog/">Blog</a></li>
+        
+        <li><a href="/init/portfolio/">Art Portfolio</a></li>
+        
+        <li><a href="/init/tech/">Tech Stack</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+  <main class="flex-grow container mx-auto p-8">
+    
+<br>
+<br>
+<br>
+<br>
+<br>
+<article class="prose dark:prose-invert max-w-none">
+    <header>
+        <h1 class="mb-2">Open Source Friday #29 - VERT</h1>
+        
+        <p class="text-sm opacity-70">Published on: 2026-10-23</p>
+        
+        
+        <p class="text-sm mt-2">
+            Tags:
+            
+            <a class="badge badge-sm" href="/init/tags/vert.html">vert</a>
+            
+            <a class="badge badge-sm" href="/init/tags/files.html">files</a>
+            
+            <a class="badge badge-sm" href="/init/tags/OSF.html">OSF</a>
+            
+        </p>
+        
+        <hr>
+    </header>
+
+    <p>VERT is a file conversion utility that uses WebAssembly to convert files on your device instead of a cloud. It supports images, audio, documents, and even video conversions. All files are converted completely on-device; this means that there's no delay between sending and receiving the files from a server -- and they will not be able to see any file you upload. </p>
+<p>Some notable features: <br />
+- No file size limits <br />
+- Supports over 250+ file formats <br />
+- Extremely user friendly interface </p>
+<p>However, the video processing might require some server side processing via FFmpeg wrapper built in Rust -&gt; This allows convert videos using the full capacity of your computer, which results in more conversions supported and being much faster (or a server somewhere, if you know what you're doing), and the VERT web interface reaches out to it in order to convert your videos, if it requests for it. You can very easily locally host this (via vertd, aka their solution to crappy video conversion services.). </p>
+<p>Repository Link: https://github.com/VERT-sh/VERT<br />
+Link for conversion: https://vert.sh<br />
+Vertd Link: https://github.com/VERT-sh/vertd</p>
+</article>
+
+  </main>
+
+  <!-- Floating Games Bookmark Tab on Right Edge (Visible After Timeline) -->
+   <!--
+  
+  <a href="/init/games/"
+     id="games-bookmark-tab"
+     class="games-bookmark-tab group"
+     aria-label="Enter Games Shelf"
+     title="Games Shelf">
+    <div class="bookmark-tab-inner">
+      <div class="bookmark-icon-container">
+        <svg class="bookmark-gamepad-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+          <path d="M6 12h4m-2-2v4"></path>
+          <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+          <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <span class="bookmark-tab-label">GAMES</span>
+      <span class="bookmark-badge-peek">PLAY</span>
+    </div>
+  </a>
+  -->
+
+  <footer class="mt-auto w-full text-center py-6">
+    Generated using <a href = "https://github.com/Andy34G7/mettu">mettu<a>, with ❤️
+  </footer>
+  <script type="module" src="/init/assets/main-BXsnnhT9.js"></script>
+</body>
+
+</html>

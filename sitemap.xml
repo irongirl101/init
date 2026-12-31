@@ -62,8 +62,18 @@
   </url>
   
   <url>
+    <loc>/init/posts/wordcraft</loc>
+    <lastmod>2026-10-16</lastmod>
+  </url>
+  
+  <url>
     <loc>/init/posts/qemu</loc>
     <lastmod>2026-07-10</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/manim</loc>
+    <lastmod>2026-10-09</lastmod>
   </url>
   
   <url>
@@ -112,6 +122,11 @@
   </url>
   
   <url>
+    <loc>/init/posts/istio</loc>
+    <lastmod>2026-10-30</lastmod>
+  </url>
+  
+  <url>
     <loc>/init/posts/scrcpy</loc>
     <lastmod>2026-05-29</lastmod>
   </url>
@@ -142,6 +157,11 @@
   </url>
   
   <url>
+    <loc>/init/posts/firecracker</loc>
+    <lastmod>2026-11-13</lastmod>
+  </url>
+  
+  <url>
     <loc>/init/posts/pennylane</loc>
     <lastmod>2026-07-03</lastmod>
   </url>
@@ -154,6 +174,11 @@
   <url>
     <loc>/init/posts/ffmpeg</loc>
     <lastmod>2026-06-19</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/vert</loc>
+    <lastmod>2026-10-23</lastmod>
   </url>
   
   <url>
@@ -184,6 +209,11 @@
   <url>
     <loc>/init/posts/swiss</loc>
     <lastmod>2026-08-14</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/presidio</loc>
+    <lastmod>2026-11-06</lastmod>
   </url>
   
 </urlset>
