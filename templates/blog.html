@@ -11,7 +11,25 @@
     <div class="divider"></div>
     {% endif %}
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-8 grid-flow-dense">
+    <div class="flex flex-col gap-4 mb-6" id="blog-filter">
+        <div id="blog-series-tabs" class="tabs tabs-boxed w-fit" aria-label="Filter posts by series">
+            <button type="button" class="tab tab-active" data-series="all" aria-pressed="true">All</button>
+            <button type="button" class="tab" data-series="osf" aria-pressed="false">OSF</button>
+            <button type="button" class="tab" data-series="brew" aria-pressed="false">Brew</button>
+            <button type="button" class="tab" data-series="study notes" aria-pressed="false">footnotes</button>
+        </div>
+        <label class="input input-bordered flex items-center gap-2 w-full">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5 opacity-60">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-4-4"></path>
+            </svg>
+            <input id="blog-search" type="search" class="grow" placeholder="Search blog posts" autocomplete="off">
+        </label>
+        <div id="blog-tags" class="flex flex-wrap gap-2" aria-label="Filter posts by tag"></div>
+        <p id="blog-filter-count" class="text-sm opacity-70" aria-live="polite"></p>
+    </div>
+
+    <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 my-8 grid-flow-dense">
     {% for post in posts %}
         {% set mod = loop.index0 % 7 %}
         {% if mod == 0 %}
@@ -43,14 +61,151 @@
             {% set body_class = "p-8" %}
             {% set title_class = "text-2xl md:text-3xl" %}
         {% endif %}
-        <a href="{{ site.base_url }}{{ post.url }}/" class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 {{ span_class }}">
+        <a href="{{ site.base_url }}{{ post.url }}/"
+           class="blog-card card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-200 hover:-translate-y-1 {{ span_class }}"
+           data-title="{{ post.title | lower }}"
+           data-tags="{{ post.tags | default([]) | join(',') | lower }}">
             <div class="card-body flex flex-col justify-between h-full {{ body_class }}">
                 <h2 class="card-title {{ title_class }}">
                     {{ post.title }}
                 </h2>
-                <p class="text-sm opacity-70 mt-4 grow-0">Published: {{ post.date }}</p>
+                <div class="mt-4 grow-0">
+                    {% if post.tags %}
+                    <div class="flex flex-wrap gap-1 mb-2">
+                        {% for tag in post.tags %}
+                        <span class="badge badge-sm badge-outline">{{ tag }}</span>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                    <p class="text-sm opacity-70">Published: {{ post.date }}</p>
+                </div>
             </div>
         </a>
     {% endfor %}
     </div>
+    <p id="blog-empty" class="hidden text-center opacity-70 py-12">
+        No posts match this filter.
+    </p>
+
+    <script>
+        (() => {
+            const cards = Array.from(document.querySelectorAll(".blog-card"));
+            const searchInput = document.getElementById("blog-search");
+            const tagsContainer = document.getElementById("blog-tags");
+            const seriesTabs = document.getElementById("blog-series-tabs");
+            const count = document.getElementById("blog-filter-count");
+            const empty = document.getElementById("blog-empty");
+            let activeTag = "";
+            let activeSeries = "all";
+
+            const tagsByKey = new Map();
+            const tagCounts = new Map();
+            cards.forEach(card => {
+                card.dataset.tags.split(",").forEach(tag => {
+                    const cleaned = tag.trim();
+                    if (cleaned) {
+                        const key = cleaned.toLowerCase();
+                        if (!tagsByKey.has(key)) tagsByKey.set(key, cleaned);
+                        tagCounts.set(key, (tagCounts.get(key) || 0) + 1);
+                    }
+                });
+            });
+
+            const makeTagButton = (key, label) => {
+                const button = document.createElement("button");
+                button.type = "button";
+                button.className = "btn btn-sm btn-outline";
+                button.textContent = label;
+                button.dataset.tag = key;
+                button.setAttribute("aria-pressed", key === activeTag ? "true" : "false");
+                if (key === activeTag) button.classList.add("btn-primary");
+
+                button.addEventListener("click", () => {
+                    activeTag = key;
+                    tagsContainer.querySelectorAll("button").forEach(item => {
+                        const active = item.dataset.tag === activeTag;
+                        item.classList.toggle("btn-primary", active);
+                        item.setAttribute("aria-pressed", active ? "true" : "false");
+                    });
+                    applyFilters();
+                });
+                return button;
+            };
+
+            tagsContainer.appendChild(makeTagButton("", "All"));
+
+            const sortedTags = Array.from(tagsByKey.entries()).sort((a, b) => {
+                const countDifference = (tagCounts.get(b[0]) || 0) - (tagCounts.get(a[0]) || 0);
+                return countDifference || a[1].localeCompare(b[1]);
+            });
+            const topTagCount = 6;
+            const topTags = sortedTags.slice(0, topTagCount);
+            const remainingTags = sortedTags.slice(topTagCount);
+
+            topTags.forEach(([key, label]) => {
+                tagsContainer.appendChild(makeTagButton(key, label));
+            });
+
+            if (remainingTags.length) {
+                const details = document.createElement("details");
+                details.className = "relative";
+
+                const summary = document.createElement("summary");
+                summary.className = "btn btn-sm btn-outline list-none";
+                summary.textContent = "More tags";
+                details.appendChild(summary);
+
+                const menu = document.createElement("ul");
+                menu.className = "menu absolute left-0 top-full z-50 mt-2 grid w-[min(90vw,48rem)] max-h-64 grid-cols-1 gap-1 overflow-y-auto rounded-box border border-base-content/10 bg-base-200/80 p-2 shadow-xl backdrop-blur-md sm:grid-cols-2 lg:grid-cols-3";
+
+                remainingTags.forEach(([key, label]) => {
+                    const item = document.createElement("li");
+                    const button = makeTagButton(key, `${label} (${tagCounts.get(key) || 0})`);
+                    button.className = "w-full justify-start";
+                    button.addEventListener("click", () => {
+                        details.open = false;
+                    });
+                    item.appendChild(button);
+                    menu.appendChild(item);
+                });
+
+                details.appendChild(menu);
+                tagsContainer.appendChild(details);
+            }
+
+            seriesTabs.querySelectorAll("[data-series]").forEach(tab => {
+                tab.addEventListener("click", () => {
+                    activeSeries = tab.dataset.series;
+                    seriesTabs.querySelectorAll("[data-series]").forEach(item => {
+                        const active = item === tab;
+                        item.classList.toggle("tab-active", active);
+                        item.setAttribute("aria-pressed", active ? "true" : "false");
+                    });
+                    applyFilters();
+                });
+            });
+
+            const applyFilters = () => {
+                const query = searchInput.value.trim().toLowerCase();
+                let visible = 0;
+
+                cards.forEach(card => {
+                    const title = card.dataset.title;
+                    const tags = card.dataset.tags.split(",").map(tag => tag.trim());
+                    const matchesSearch = !query || title.includes(query) || tags.some(tag => tag.includes(query));
+                    const matchesTag = !activeTag || tags.includes(activeTag);
+                    const matchesSeries = activeSeries === "all" || tags.includes(activeSeries);
+                    const show = matchesSearch && matchesTag && matchesSeries;
+                    card.classList.toggle("hidden", !show);
+                    if (show) visible += 1;
+                });
+
+                count.textContent = `${visible} post${visible === 1 ? "" : "s"} shown`;
+                empty.classList.toggle("hidden", visible !== 0);
+            };
+
+            searchInput.addEventListener("input", applyFilters);
+            applyFilters();
+        })();
+    </script>
 {% endblock %}
