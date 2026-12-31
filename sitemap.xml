@@ -37,6 +37,11 @@
   </url>
   
   <url>
+    <loc>/init/posts/Redis-brew</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  
+  <url>
     <loc>/init/posts/crowdstrike</loc>
     <lastmod>2026-08-05</lastmod>
   </url>
@@ -49,6 +54,16 @@
   <url>
     <loc>/init/posts/prometheus</loc>
     <lastmod>2026-09-11</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/Ghidra-brew</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/zeek-brew</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   
   <url>
@@ -92,6 +107,11 @@
   </url>
   
   <url>
+    <loc>/init/posts/istio-brew</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  
+  <url>
     <loc>/init/posts/langchain</loc>
     <lastmod>2026-06-26</lastmod>
   </url>
@@ -104,6 +124,11 @@
   <url>
     <loc>/init/posts/linux</loc>
     <lastmod>2026-08-28</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/OpenTofu-brew</loc>
+    <lastmod>2026-11-27</lastmod>
   </url>
   
   <url>
@@ -167,11 +192,6 @@
   </url>
   
   <url>
-    <loc>/init/posts/indiafoss26</loc>
-    <lastmod>2026-09-28</lastmod>
-  </url>
-  
-  <url>
     <loc>/init/posts/ffmpeg</loc>
     <lastmod>2026-06-19</lastmod>
   </url>
@@ -184,6 +204,11 @@
   <url>
     <loc>/init/posts/zeek</loc>
     <lastmod>2026-09-04</lastmod>
+  </url>
+  
+  <url>
+    <loc>/init/posts/k8s-brew</loc>
+    <lastmod>2026-11-20</lastmod>
   </url>
   
   <url>

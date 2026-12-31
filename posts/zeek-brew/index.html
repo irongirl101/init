@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="frank">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew #4 - Zeek | init</title>
+  <link rel="stylesheet" href="/init/assets/main-D-RMEcvB.css">
+</head>
+
+<body class="pt-24 min-h-screen flex flex-col ">
+  <canvas id="res-canvas"></canvas>
+  <div class="glass-navbar fixed top-4 left-0 right-0 mx-auto z-50">
+    <div class="navbar">
+    <div class="flex-1">
+      <a href="/init/" class="btn btn-ghost text-xl">init</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1">
+        
+        <li><a href="/init/">Home</a></li>
+        
+        <li><a href="/init/blog/">Blog</a></li>
+        
+        <li><a href="/init/portfolio/">Art Portfolio</a></li>
+        
+        <li><a href="/init/tech/">Tech Stack</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+  <main class="flex-grow container mx-auto p-8">
+    
+<br>
+<br>
+<br>
+<br>
+<br>
+<article class="prose dark:prose-invert max-w-none">
+    <header>
+        <h1 class="mb-2">Brew #4 - Zeek</h1>
+        
+        <p class="text-sm opacity-70">Published on: 2026-12-11</p>
+        
+        
+        <p class="text-sm mt-2">
+            Tags:
+            
+            <a class="badge badge-sm" href="/init/tags/Security.html">Security</a>
+            
+            <a class="badge badge-sm" href="/init/tags/Brew.html">Brew</a>
+            
+        </p>
+        
+        <hr>
+    </header>
+
+    <p>Here’s your fresh brew for this week!  (Issues brewed: 4) </p>
+<p>This week’s blend - Zeek!</p>
+<p>zeek, and you shall find </p>
+<p>What is zeek? </p>
+<p>It is a powerful tool for analyzing network traffic and monitoring network security. It is passive in nature, and is used as a monitor to support investigations of suspicious or malicious activities. </p>
+<p>The major component that can be derived from zeek - is the extensive logs describing network activity, not just connections on the wire but also application-layer transcripts. </p>
+<p>It writes such logs into structured tab-separated or JSON log files suitable for post-processing with external software. For example a connection log (conn.log) it can look like this </p>
+<div class="codehilite"><pre><span></span><code> ts      uid     id.orig_h       id.orig_p       id.resp_h       id.resp_p       proto   service  duration        orig_bytes      resp_bytes      conn_state      local_orig      local_resp       missed_bytes    history orig_pkts       orig_ip_bytes   resp_pkts       resp_ip_bytes    tunnel_parents  ip_proto
+1747147647.668533       CgnovV3tXhiyU385S       192.168.1.8     52917   192.0.78.212    80       tcp     http    0.098478        71      377     SF      T       F       0       ShADadFf 6       335     4       549     -       6
+1747147654.275660       Cr9BdR12amVJ5y2dE9      192.168.1.8     52918   192.0.78.150    80  
+</code></pre></div>
+
+<p>(This is a cut and from a demo of zeek - and no, these values are not attributed to me - I am not doxxing myself :p) </p>
+<p>Its not just this, its efforts can be extended to detecting malware by interfacing to external registries and reporting vulnerable versions of software seen on the network, IDing popular web applications SSH brute-forcing and more. </p>
+<p>BUT WAIT, THERES MORE. </p>
+<p>It even provides its own domain-specific Turing-complete (means that the language is capable of expressing general computational logic) scripting language for expressing arbitrary analysis tasks. Think of the Zeek language as a “domain-specific Python” (or Perl): just like Python, the system comes with a large set of pre-built functionality (the “standard library”), yet users can also put Zeek to use in novel ways by writing custom code.</p>
+<p>A random fact to end today's brew - the original software was called ‘Bro’ , and is even named as that n its paper (fact check: https://www.usenix.org/legacy/publications/library/proceedings/sec98/full_papers/paxson/paxson.pdf), all they way back in ’95-’98. </p>
+<p>Hope you learnt something new today, and see y’all next week for more :D</p>
+</article>
+
+  </main>
+
+  <!-- Floating Games Bookmark Tab on Right Edge (Visible After Timeline) -->
+   <!--
+  
+  <a href="/init/games/"
+     id="games-bookmark-tab"
+     class="games-bookmark-tab group"
+     aria-label="Enter Games Shelf"
+     title="Games Shelf">
+    <div class="bookmark-tab-inner">
+      <div class="bookmark-icon-container">
+        <svg class="bookmark-gamepad-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+          <path d="M6 12h4m-2-2v4"></path>
+          <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+          <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <span class="bookmark-tab-label">GAMES</span>
+      <span class="bookmark-badge-peek">PLAY</span>
+    </div>
+  </a>
+  -->
+
+  <footer class="mt-auto w-full text-center py-6">
+    Generated using <a href = "https://github.com/Andy34G7/mettu">mettu<a>, with ❤️
+  </footer>
+  <script type="module" src="/init/assets/main-BXsnnhT9.js"></script>
+</body>
+
+</html>

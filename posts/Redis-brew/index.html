@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="frank">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew #3 - Redis | init</title>
+  <link rel="stylesheet" href="/init/assets/main-D-RMEcvB.css">
+</head>
+
+<body class="pt-24 min-h-screen flex flex-col ">
+  <canvas id="res-canvas"></canvas>
+  <div class="glass-navbar fixed top-4 left-0 right-0 mx-auto z-50">
+    <div class="navbar">
+    <div class="flex-1">
+      <a href="/init/" class="btn btn-ghost text-xl">init</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1">
+        
+        <li><a href="/init/">Home</a></li>
+        
+        <li><a href="/init/blog/">Blog</a></li>
+        
+        <li><a href="/init/portfolio/">Art Portfolio</a></li>
+        
+        <li><a href="/init/tech/">Tech Stack</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+  <main class="flex-grow container mx-auto p-8">
+    
+<br>
+<br>
+<br>
+<br>
+<br>
+<article class="prose dark:prose-invert max-w-none">
+    <header>
+        <h1 class="mb-2">Brew #3 - Redis</h1>
+        
+        <p class="text-sm opacity-70">Published on: 2026-12-04</p>
+        
+        
+        <p class="text-sm mt-2">
+            Tags:
+            
+            <a class="badge badge-sm" href="/init/tags/DBMS.html">DBMS</a>
+            
+            <a class="badge badge-sm" href="/init/tags/Brew.html">Brew</a>
+            
+        </p>
+        
+        <hr>
+    </header>
+
+    <p>Here’s your fresh brew for this week!  (Issues brewed: 3) </p>
+<p>This week’s blend - Redis! <br />
+(I apologize to all the affected fellow 3rd year folks given we had our DBMS paper today :P) </p>
+<p>First off - what is Redis? <br />
+It is an NoSQL key-value based database - built for real-time data-driven applications. It is considered to be one of the fastest, feature-rich cache, data structure server and vector+document query engine. </p>
+<p>It supports many datatypes like strings, hashes, sets, lists and even JSON - not just key-value pairs!   It also supports other non-built-in data structures due to its modules API (modules here make it possible to to extend Redis functionality - by exporting a handwritten C header file as an API) </p>
+<p>Redis is fast due to it keeping data primarily in memory - allowing it to avoid the overhead of disk access for normal read/write operations. It uses highly optimized data structures like hash tables, skip lists, and even linked lists, depending on the use case (ofc) . All of these allow Redis to achieve a sub-millisecond latency for many workloads. </p>
+<p>Despite it being an in-memory database, it can save data to disk using RDB (Redis DB duh), and AOF (append-only files) - it can survive restarts! </p>
+<p>It has become the de facto standard for use cases like caching, session management, Full-Text Searches (searches across the full file or text), inter-service communications and vector search!</p>
+<p>Another thing that I personally find interesting about Redis is that it’s a framework for publish and subscriber architecture! This allows applications to publish messages to channels and have other applications subscribe to them. This is super useful for real-time notifications and messaging .(messages being anything that needs to be communicated with from one application to the other application). </p>
+<p>Sticking with last week’s digress theme - Redis was built out of pure necessity. Salvatore Sanfilippo (or antirez) built it when he was working on a real-time web analytics system back in 2009 - to handle heavy workloads. </p>
+<p>Hope you learnt something new today, and see y’all next week for more :D</p>
+</article>
+
+  </main>
+
+  <!-- Floating Games Bookmark Tab on Right Edge (Visible After Timeline) -->
+   <!--
+  
+  <a href="/init/games/"
+     id="games-bookmark-tab"
+     class="games-bookmark-tab group"
+     aria-label="Enter Games Shelf"
+     title="Games Shelf">
+    <div class="bookmark-tab-inner">
+      <div class="bookmark-icon-container">
+        <svg class="bookmark-gamepad-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+          <path d="M6 12h4m-2-2v4"></path>
+          <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+          <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <span class="bookmark-tab-label">GAMES</span>
+      <span class="bookmark-badge-peek">PLAY</span>
+    </div>
+  </a>
+  -->
+
+  <footer class="mt-auto w-full text-center py-6">
+    Generated using <a href = "https://github.com/Andy34G7/mettu">mettu<a>, with ❤️
+  </footer>
+  <script type="module" src="/init/assets/main-BXsnnhT9.js"></script>
+</body>
+
+</html>

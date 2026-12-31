@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="frank">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew #6 - Istio | init</title>
+  <link rel="stylesheet" href="/init/assets/main-D-RMEcvB.css">
+</head>
+
+<body class="pt-24 min-h-screen flex flex-col ">
+  <canvas id="res-canvas"></canvas>
+  <div class="glass-navbar fixed top-4 left-0 right-0 mx-auto z-50">
+    <div class="navbar">
+    <div class="flex-1">
+      <a href="/init/" class="btn btn-ghost text-xl">init</a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1">
+        
+        <li><a href="/init/">Home</a></li>
+        
+        <li><a href="/init/blog/">Blog</a></li>
+        
+        <li><a href="/init/portfolio/">Art Portfolio</a></li>
+        
+        <li><a href="/init/tech/">Tech Stack</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+  <main class="flex-grow container mx-auto p-8">
+    
+<br>
+<br>
+<br>
+<br>
+<br>
+<article class="prose dark:prose-invert max-w-none">
+    <header>
+        <h1 class="mb-2">Brew #6 - Istio</h1>
+        
+        <p class="text-sm opacity-70">Published on: 2026-12-26</p>
+        
+        
+        <p class="text-sm mt-2">
+            Tags:
+            
+            <a class="badge badge-sm" href="/init/tags/CNCF.html">CNCF</a>
+            
+            <a class="badge badge-sm" href="/init/tags/Brew.html">Brew</a>
+            
+        </p>
+        
+        <hr>
+    </header>
+
+    <p>Here’s your fresh brew for this week!  <br />
+(Issues brewed: 6) </p>
+<p>This week’s blend - Istio!</p>
+<p>Istio is an open source service mesh that layers transparently onto existing distributed applications. Its powerful features provide a uniform and more efficient way to secure, connect, and monitor services. It also helps with load balancing, service to service authentication and monitoring- with almost no extra service charge. </p>
+<p>Istio basically provides an abstraction layer over the underlying cluster management platform - such as k8s. Its majorly composed of 3 parts - Envoy (process ingress, egress traffic between services), Ztunnel (secure connectivity and observability), Istiod (discovery, config and cert management).</p>
+<p>Istio enables policy enforcement and mesh monitoring from a single centralized control point, independent of application evolution. As a result, operators can ensure continuous policy compliance through a simplified management plane.  </p>
+<p>A feature I wanna deep dive into are canary deployments - istio would be able to send traffic to a new version of the application without requiring a dev to change the application code itself. The dev could also send it to a select percent of users. For example, check out this yaml: </p>
+<p>apiVersion: networking.istio.io/v1<br />
+kind: VirtualService<br />
+metadata:<br />
+  name: payment<br />
+spec:<br />
+  hosts:<br />
+    - payment<br />
+  http:<br />
+    - route:<br />
+        - destination:<br />
+            host: payment<br />
+            subset: v1<br />
+          weight: 90<br />
+        - destination:<br />
+            host: payment<br />
+            subset: v2<br />
+          weight: 10</p>
+<p>This would tell istio to send v1 to 90% of the traffic, and v2 to 10%. This way, the dev could gradually increase traffic to the new version, than risking a full deployment at once. (Also, The VirtualService references subsets v1 and v2, but those subsets must be defined in a DestinationRule).</p>
+<p>As a bit of a digress - The project was started by teams from Google and IBM in partnership with the Envoy team from Lyft. It’s been developed fully in the open on GitHub! And istio in greek means sail (which would explain their logo) </p>
+<p>Hope you learnt something new today, and see y’all next week for more :D</p>
+</article>
+
+  </main>
+
+  <!-- Floating Games Bookmark Tab on Right Edge (Visible After Timeline) -->
+   <!--
+  
+  <a href="/init/games/"
+     id="games-bookmark-tab"
+     class="games-bookmark-tab group"
+     aria-label="Enter Games Shelf"
+     title="Games Shelf">
+    <div class="bookmark-tab-inner">
+      <div class="bookmark-icon-container">
+        <svg class="bookmark-gamepad-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+          <path d="M6 12h4m-2-2v4"></path>
+          <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+          <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <span class="bookmark-tab-label">GAMES</span>
+      <span class="bookmark-badge-peek">PLAY</span>
+    </div>
+  </a>
+  -->
+
+  <footer class="mt-auto w-full text-center py-6">
+    Generated using <a href = "https://github.com/Andy34G7/mettu">mettu<a>, with ❤️
+  </footer>
+  <script type="module" src="/init/assets/main-BXsnnhT9.js"></script>
+</body>
+
+</html>
