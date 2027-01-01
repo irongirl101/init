@@ -5,6 +5,7 @@ layout: "post"
 tags: 
     - "footnotes" 
     - "Introduction" 
+    - "blog"
 ---
 
 Hellow - as you may or may not know, I was selected for a scholarship (LiFT) under the Linux Foundation - and now am persuing Kubernetes under them. But i wanted to share all my learnings over here :) 
