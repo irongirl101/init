@@ -629,6 +629,12 @@ def parse_file(filepath, pygments_theme, markdown_config=None):
     # Normalize Windows paths
     url_path = url_path.replace(os.sep, "/")
 
+    if url_path.startswith("posts/footnotes/"):
+        post_tags = _ensure_sequence(page_config.get("tags"))
+        if not any(str(tag).lower() == "footnotes" for tag in post_tags):
+            post_tags.append("footnotes")
+        page_config["tags"] = post_tags
+
     if not page_config.get("url"):
         if url_path == "index":
             page_config["url"] = "/"
